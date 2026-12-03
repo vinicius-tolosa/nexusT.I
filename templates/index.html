@@ -1,0 +1,377 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Estilos específicos para o Hero e Layout sem Bootstrap -->
+<style>
+    .hero {
+        background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+        color: #ffffff;
+        text-align: center;
+        padding: 100px 0;
+    }
+    .hero p.lead {
+        color: #94a3b8 !important;
+    }
+</style>
+
+<!-- Hero Section -->
+<section id="inicio" class="hero">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+        <div style="display: flex; justify-content: center; text-align: center;">
+            <div style="max-width: 800px; width: 100%;">
+                <h1 style="font-size: 2.8rem; font-weight: 700; margin-bottom: 20px;">Soluções em TI para seu Negócio</h1>
+                <p class="lead" style="font-size: 1.2rem; margin-bottom: 30px;">Infraestrutura, segurança, desenvolvimento e suporte técnico de excelência para empresas de todos os tamanhos.</p>
+                <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                    <a href="/cadastro-cliente" style="background-color: #0d6efd; color: #fff; padding: 12px 24px; font-size: 1rem; text-decoration: none; border-radius: 5px; display: inline-flex; align-items: center; gap: 8px;">
+                        <i class="fas fa-user-plus"></i> Solicitar Orçamento
+                    </a>
+                    <a href="#servicos" style="background-color: transparent; border: 2px solid #fff; color: #fff; padding: 12px 24px; font-size: 1rem; text-decoration: none; border-radius: 5px; display: inline-flex; align-items: center; gap: 8px;">
+                        <i class="fas fa-chevron-down"></i> Conhecer Serviços
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seção Quem Somos e Nossos Valores -->
+<section style="padding: 80px 0; background-color: #ffffff;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+        
+        <!-- Quem Somos -->
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px; margin-bottom: 60px;">
+            <div style="flex: 1; min-width: 300px;">
+                <h6 style="color: #0d6efd; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;">Quem Somos</h6>
+                <h2 style="font-size: 2.3rem; font-weight: 700; color: #111827; margin-bottom: 20px;">Inovação e Excelência em Soluções Tecnológicas</h2>
+                <p style="color: #4b5563; font-size: 1.05rem; line-height: 1.6; margin-bottom: 15px;">
+                    Nós somos especialistas em transformar desafios complexos de TI em infraestruturas seguras, eficientes e escaláveis. Combinamos conhecimento técnico avançado e foco estratégico para impulsionar empresas de todos os portes rumo à maturidade digital.
+                </p>
+                <p style="color: #4b5563; font-size: 1.05rem; line-height: 1.6;">
+                    Nosso compromisso é entregar excelência operacional, blindando dados e otimizando processos para que o seu negócio cresça sem interrupções e com total segurança.
+                </p>
+            </div>
+            
+            <div style="flex: 1; min-width: 300px;">
+                <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.3rem; font-weight: 700; color: #111827; margin-bottom: 20px; border-bottom: 2px solid #0d6efd; padding-bottom: 10px; display: inline-block;">Por que nos escolher?</h3>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 15px;">
+                        <li style="display: flex; align-items: flex-start; gap: 12px; color: #334155;">
+                            <i class="fas fa-check-circle" style="color: #198754; font-size: 1.2rem; margin-top: 3px;"></i>
+                            <span><strong>Atendimento Especializado:</strong> Suporte técnico ágil e direcionado para a sua realidade.</span>
+                        </li>
+                        <li style="display: flex; align-items: flex-start; gap: 12px; color: #334155;">
+                            <i class="fas fa-check-circle" style="color: #198754; font-size: 1.2rem; margin-top: 3px;"></i>
+                            <span><strong>Segurança Robusta:</strong> Proteção avançada contra ameaças cibernéticas e perda de dados.</span>
+                        </li>
+                        <li style="display: flex; align-items: flex-start; gap: 12px; color: #334155;">
+                            <i class="fas fa-check-circle" style="color: #198754; font-size: 1.2rem; margin-top: 3px;"></i>
+                            <span><strong>Projetos Personalizados:</strong> Infraestrutura de redes e softwares moldados sob medida para o seu fluxo.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Serviços Destaque -->
+<section id="servicos" style="padding: 60px 0;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+        <h2 style="text-align: center; margin-bottom: 40px; font-weight: 700; color: #111827;">Nossos Serviços</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+            
+            <div style="flex: 1; min-width: 250px; max-width: 280px; display: flex;">
+                <div class="card service-card" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid #e5e7eb; border-radius: 8px; padding: 20px; background: #fff;">
+                    <div>
+                        <i class="fas fa-network-wired" style="font-size: 3rem; color: var(--primary, #0d6efd); margin-bottom: 20px;"></i>
+                        <h5 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; color: #111827;">Infraestrutura de Redes</h5>
+                        <p style="color: #64748b; font-size: 0.9rem;">Projetos estruturados, configuração de roteadores, VPNs seguras e alta disponibilidade para manter sua empresa sempre conectada.</p>
+                    </div>
+                    <div>
+                        <a href="/infraestrutura" style="display: inline-block; background-color: #0d6efd; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; margin-top: 15px; font-size: 0.9rem;">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="flex: 1; min-width: 250px; max-width: 280px; display: flex;">
+                <div class="card service-card" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid #e5e7eb; border-radius: 8px; padding: 20px; background: #fff;">
+                    <div>
+                        <i class="fas fa-shield-alt" style="font-size: 3rem; color: var(--danger, #dc3545); margin-bottom: 20px;"></i>
+                        <h5 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; color: #111827;">Segurança da Informação</h5>
+                        <p style="color: #64748b; font-size: 0.9rem;">Proteção de dados e trabalhando com mitigação de vulnerabilidades, políticas de acesso restrito e blindagem contra ataques virtuais e vazamentos.</p>
+                    </div>
+                    <div>
+                        <a href="/seguranca" style="display: inline-block; background-color: #dc3545; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; margin-top: 15px; font-size: 0.9rem;">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="flex: 1; min-width: 250px; max-width: 280px; display: flex;">
+                <div class="card service-card" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid #e5e7eb; border-radius: 8px; padding: 20px; background: #fff;">
+                    <div>
+                        <i class="fas fa-code" style="font-size: 3rem; color: var(--success, #198754); margin-bottom: 20px;"></i>
+                        <h5 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; color: #111827;">Desenvolvimento de Software</h5>
+                        <p style="color: #64748b; font-size: 0.9rem;">Aplicações web e mobile personalizadas, criação de sistemas web, automações e ferramentas sob medida para otimizar a operação e a produtividade interna.</p>
+                    </div>
+                    <div>
+                        <a href="/desenvolvimento" style="display: inline-block; background-color: #198754; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; margin-top: 15px; font-size: 0.9rem;">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="flex: 1; min-width: 250px; max-width: 280px; display: flex;">
+                <div class="card service-card" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid #e5e7eb; border-radius: 8px; padding: 20px; background: #fff;">
+                    <div>
+                        <i class="fas fa-headset" style="font-size: 3rem; color: var(--info, #0dcaf0); margin-bottom: 20px;"></i>
+                        <h5 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; color: #111827;">Suporte Técnico Avançado</h5>
+                        <p style="color: #64748b; font-size: 0.9rem;">Suporte 24/7 para seus sistemas com atendimento ágil para resolução de falhas de hardware, software e monitoramento contínuo dos ambientes.</p>
+                    </div>
+                    <div>
+                        <a href="/suporte" style="display: inline-block; background-color: #0dcaf0; color: #000; padding: 8px 16px; border-radius: 4px; text-decoration: none; margin-top: 15px; font-size: 0.9rem;">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Vídeos de Projetos (Com controle de volume em estilo YouTube) -->
+<section style="padding: 60px 0; background-color: #f8fafc;">
+    <div class="container" style="max-width: 1500px; margin: 0 auto; padding: 0 25px;">
+        <h2 style="text-align: center; margin-bottom: 40px; font-weight: 700; color: #111827;">Vídeos de Projetos</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 30px; justify-content: center;">
+            {% if videos %}
+                {% for video in videos %}
+                <div style="flex: 1; min-width: 320px; max-width: 500px; display: flex;">
+                    <div class="card shadow-sm" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid #e5e7eb; border-radius: 8px; background: #fff;">
+                        
+                        <!-- Container do Vídeo -->
+                        <div style="position: relative; background-color: #000; border-top-left-radius: 8px; border-top-right-radius: 8px; overflow: hidden; height: 300px;">
+                            <video id="video-item-{{ video.id }}" style="width: 100%; height: 100%; object-fit: cover;" src="{{ url_for('static', filename='uploads/' + video.arquivo) }}"></video>
+                        </div>
+
+                        <div style="padding: 25px; text-align: left; flex-grow: 1;">
+                            <h5 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; color: #111827;">{{ video.titulo }}</h5>
+                            <p style="color: #64748b; font-size: 0.95rem; margin-bottom: 20px;">{{ video.descricao }}</p>
+                            
+                            <!-- Controles (Play, Reiniciar, Mudo e Slider de Volume Estilo YouTube) -->
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                                <button type="button" onclick="togglePlay('video-item-{{ video.id }}', this)" style="background-color: #0d6efd; color: white; border: none; padding: 8px 14px; border-radius: 4px; cursor: pointer; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 5px;">
+                                    <i class="fas fa-play"></i> Play
+                                </button>
+                                <button type="button" onclick="restartVideo('video-item-{{ video.id }}')" style="background-color: #6c757d; color: white; border: none; padding: 8px 10px; border-radius: 4px; cursor: pointer; font-size: 0.9rem;" title="Reiniciar">
+                                    <i class="fas fa-redo"></i>
+                                </button>
+                                
+                                <!-- Controles de Volume Estilo YouTube -->
+                                <div style="display: inline-flex; gap: 8px; margin-left: auto; align-items: center; background: #f1f5f9; padding: 6px 10px; border-radius: 6px; border: 1px solid #e2e8f0;">
+                                    <button type="button" id="mute-btn-{{ video.id }}" onclick="toggleMute('video-item-{{ video.id }}')" style="background: transparent; border: none; color: #334155; cursor: pointer; font-size: 1rem;" title="Mudo/Desmudo">
+                                        <i class="fas fa-volume-up" id="mute-icon-{{ video.id }}"></i>
+                                    </button>
+                                    <input type="range" id="volume-slider-{{ video.id }}" min="0" max="1" step="0.05" value="1" oninput="setVolume('video-item-{{ video.id }}', this.value)" style="width: 80px; accent-color: #0d6efd; cursor: pointer;" title="Ajustar Volume">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                {% endfor %}
+            {% else %}
+                <div class="col-12 text-center" style="width: 100%;">
+                    <p style="color: #64748b;">Nenhum vídeo cadastrado no momento.</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+<!-- Projetos em Destaque -->
+<section style="padding: 60px 0; background-color: #f1f5f9;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+        <h2 style="text-align: center; margin-bottom: 40px; font-weight: 700; color: #111827;">Projetos em Destaque</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+            {% if projetos %}
+                {% for projeto in projetos %}
+                <div style="flex: 1; min-width: 280px; max-width: 350px; display: flex;">
+                    <div class="card project-card" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid #e5e7eb; border-radius: 8px; background: #fff;">
+                        
+                        <!-- SLIDER DO CARD PRINCIPAL -->
+                        <div class="project-slider" style="position: relative; height: 200px; overflow: hidden; background-color: #212529; border-top-left-radius: 8px; border-top-right-radius: 8px;">
+                            {% if projeto.imagem %}
+                            <img src="{{ url_for('static', filename='uploads/' + projeto.imagem) }}" class="slide-img active-slide" alt="{{ projeto.titulo }}" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0; transition: opacity 0.6s ease-in-out; opacity: 1;">
+                            {% endif %}
+                            
+                            {% if projeto.imagem2 %}
+                            <img src="{{ url_for('static', filename='uploads/' + projeto.imagem2) }}" class="slide-img" alt="{{ projeto.titulo }}" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0; transition: opacity 0.6s ease-in-out; opacity: 0;">
+                            {% endif %}
+                            
+                            {% if projeto.imagem3 %}
+                            <img src="{{ url_for('static', filename='uploads/' + projeto.imagem3) }}" class="slide-img" alt="{{ projeto.titulo }}" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0; transition: opacity 0.6s ease-in-out; opacity: 0;">
+                            {% endif %}
+
+                            {% if not projeto.imagem and not projeto.imagem2 and not projeto.imagem3 %}
+                            <div style="display: flex; align-items: center; justify-content: center; height: 100%; background-color: #6c757d;">
+                                <i class="fas fa-image text-white fa-3x" style="color: #fff;"></i>
+                            </div>
+                            {% endif %}
+                        </div>
+
+                        <div style="padding: 20px; text-align: left; flex-grow: 1;">
+                            <span style="display: inline-block; margin-bottom: 10px; background-color: #0d6efd; color: white; padding: 4px 10px; border-radius: 4px; font-size: 0.85rem;">{{ projeto.tipo_projeto }}</span>
+                            <h5 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; color: #111827;">{{ projeto.titulo }}</h5>
+                            <p style="color: #64748b; font-size: 0.9rem;">{{ projeto.descricao[:100] }}...</p>
+                        </div>
+
+                        <div style="padding: 0 20px 20px 20px;">
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#modal-{{ projeto.id }}" style="width: 100%; background-color: #0d6efd; color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer;">
+                                <i class="fas fa-eye"></i> Visualizar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal -->
+                <div class="modal fade" id="modal-{{ projeto.id }}" tabindex="-1">
+                    <div class="modal-dialog modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title">{{ projeto.titulo }}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <!-- SLIDER DENTRO DO MODAL -->
+                                <div class="project-slider" style="position: relative; height: 350px; overflow: hidden; background-color: #212529; border-radius: 6px; margin-bottom: 15px;">
+                                    {% if projeto.imagem %}
+                                    <img src="{{ url_for('static', filename='uploads/' + projeto.imagem) }}" class="slide-img active-slide" alt="{{ projeto.titulo }}" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0; transition: opacity 0.6s ease-in-out; opacity: 1;">
+                                    {% endif %}
+                                    
+                                    {% if projeto.imagem2 %}
+                                    <img src="{{ url_for('static', filename='uploads/' + projeto.imagem2) }}" class="slide-img" alt="{{ projeto.titulo }}" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0; transition: opacity 0.6s ease-in-out; opacity: 0;">
+                                    {% endif %}
+                                    
+                                    {% if projeto.imagem3 %}
+                                    <img src="{{ url_for('static', filename='uploads/' + projeto.imagem3) }}" class="slide-img" alt="{{ projeto.titulo }}" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0; transition: opacity 0.6s ease-in-out; opacity: 0;">
+                                    {% endif %}
+                                </div>
+
+                                <div style="margin-top: 15px;">
+                                    <p><strong>Tipo:</strong> {{ projeto.tipo_projeto }}</p>
+                                    <p>{{ projeto.descricao }}</p>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <a href="/cadastro-cliente" style="background-color: #0d6efd; color: white; padding: 8px 16px; border-radius: 4px; text-decoration: none;">
+                                    <i class="fas fa-handshake"></i> Solicitar Serviço Semelhante
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            {% else %}
+                <div class="col-12 text-center" style="width: 100%;">
+                    <p style="color: #64748b;">Nenhum projeto cadastrado no momento.</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+<!-- Mapa / Sketchup -->
+<div style="padding: 60px 0; text-align: center;">
+    <div style="width: 100%; max-width: 900px; height: 500px; margin: auto; border-radius: 12px; overflow: hidden; border: 2px solid #cbd5e1; box-shadow: 0px 10px 25px rgba(0,0,0,0.08);">
+        <iframe
+        src="https://app.sketchup.com/share/tc/northAmerica/lNDt2Cba_Zk?source=web&stoken=ISfaKrfO7b5_4F7grvmbz6zWBri-OD5ktZyLb9zrvK369t-1kTf37NT9PqNTOwK4"
+        style="border:0; width: 100%; height: 100%;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</div>
+
+<!-- SCRIPTS DE CONTROLE (SLIDERS E VÍDEOS) -->
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        // Sliders automáticos de imagens de projetos
+        const sliders = document.querySelectorAll('.project-slider');
+        sliders.forEach(slider => {
+            const images = slider.querySelectorAll('.slide-img');
+            if (images.length > 1) {
+                let currentIndex = 0;
+                setInterval(() => {
+                    images[currentIndex].style.opacity = '0';
+                    images[currentIndex].classList.remove('active-slide');
+                    currentIndex = (currentIndex + 1) % images.length;
+                    images[currentIndex].style.opacity = '1';
+                    images[currentIndex].classList.add('active-slide');
+                }, 3000);
+            }
+        });
+    });
+
+    // Funções de Play/Pause e Reinício dos Vídeos
+    function togglePlay(videoId, btn) {
+        const video = document.getElementById(videoId);
+        if (video.paused) {
+            video.play();
+            btn.innerHTML = '<i class="fas fa-pause"></i> Pausa';
+            btn.style.backgroundColor = '#dc3545';
+        } else {
+            video.pause();
+            btn.innerHTML = '<i class="fas fa-play"></i> Play';
+            btn.style.backgroundColor = '#0d6efd';
+        }
+    }
+
+    function restartVideo(videoId) {
+        const video = document.getElementById(videoId);
+        video.currentTime = 0;
+        video.pause();
+        const card = video.closest('.card');
+        const playBtn = card.querySelector('button');
+        playBtn.innerHTML = '<i class="fas fa-play"></i> Play';
+        playBtn.style.backgroundColor = '#0d6efd';
+    }
+
+    // Funções de Controle de Volume (Estilo YouTube)
+    function setVolume(videoId, value) {
+        const video = document.getElementById(videoId);
+        const slider = document.getElementById('volume-slider-' + video.id.split('-')[2]);
+        const icon = document.getElementById('mute-icon-' + video.id.split('-')[2]);
+
+        video.volume = value;
+        if (value == 0) {
+            video.muted = true;
+            icon.className = 'fas fa-volume-mute';
+        } else {
+            video.muted = false;
+            if (value > 0.5) {
+                icon.className = 'fas fa-volume-up';
+            } else {
+                icon.className = 'fas fa-volume-down';
+            }
+        }
+    }
+
+    function toggleMute(videoId) {
+        const video = document.getElementById(videoId);
+        const idNum = video.id.split('-')[2];
+        const slider = document.getElementById('volume-slider-' + idNum);
+        const icon = document.getElementById('mute-icon-' + idNum);
+
+        if (video.muted || video.volume === 0) {
+            video.muted = false;
+            video.volume = slider.value > 0 ? slider.value : 0.5; // Restaura último ou 50%
+            slider.value = video.volume;
+            icon.className = video.volume > 0.5 ? 'fas fa-volume-up' : 'fas fa-volume-down';
+        } else {
+            video.muted = true;
+            slider.value = 0;
+            icon.className = 'fas fa-volume-mute';
+        }
+    }
+</script>
+{% endblock %}
